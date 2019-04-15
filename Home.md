@@ -16,6 +16,6 @@
 # 문서 링크
 [Test] (https://github.com/n13246/study)
 
-[미생성 문서1] (https://github.om/n13246/study/wiki/미생성)
+[미생성 문서1] (https://github.com/n13246/study/wiki/미생성)
 
 [[미생성 문서2]]
